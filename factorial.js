@@ -7,7 +7,7 @@ function calcularFactorial(numero) {
         factorial = factorial * i;
     }
 
-    console.log(factorial)
+    console.log("El factorial de " + numero + " es: " + factorial)
 }
 
 let numero = Number(prompt("Ingrese el número a calacular su factorial: "));
